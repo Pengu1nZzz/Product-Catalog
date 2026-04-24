@@ -1,0 +1,4 @@
+deployment/.DS_Store
+/node_modules
+/public/build
+/vendor
